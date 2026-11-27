@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endres Restaurante | Buffet, Churrasco, Picadão &amp; Muito Mais</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link" aria-label="Endres Restaurante Início">
+                <svg class="logo-svg" viewBox="0 0 280 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M52 46L140 24L228 46L140 72L52 46Z" fill="#E11D24"/>
+                    <path d="M90 66L194 26L200 32L96 72Z" fill="#FFFFFF"/>
+                    <path d="M188 66L86 24L81 30L182 72Z" fill="#FFFFFF"/>
+                    <path d="M84 23L92 26L89 31L82 28Z" fill="#FFFFFF"/>
+                    <path d="M79 26L87 29L84 34L77 31Z" fill="#FFFFFF"/>
+                    <ellipse cx="140" cy="24" rx="58" ry="13" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.5"/>
+                    <ellipse cx="140" cy="23" rx="34" ry="6" fill="#E5E5E5" stroke="#0A0A0A" stroke-width="1.5"/>
+                    <text x="140" y="96" text-anchor="middle" fill="#FFFFFF" font-family="'Alex Brush', 'Brush Script MT', cursive" font-size="44" letter-spacing="1">Endres</text>
+                    <text x="140" y="114" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11.5" letter-spacing="4.8">RESTAURANTE</text>
+                </svg>
+            </a>
+
+            <nav class="nav-links" aria-label="Navegação Principal">
+                <a href="#inicio">Início</a>
+                <a href="#destaques">Tem de Tudo</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#contato">Localização</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#reservas" class="btn btn-red">Reservar / Encomendar</a>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#inicio" class="mobile-link">Início</a>
+            <a href="#destaques" class="mobile-link">Tem de Tudo</a>
+            <a href="#cardapio" class="mobile-link">Cardápio</a>
+            <a href="#galeria" class="mobile-link">Galeria</a>
+            <a href="#contato" class="mobile-link">Localização</a>
+            <a href="#reservas" class="btn btn-red mobile-cta">Reservar / Encomendar</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=85" alt="Churrasco, carnes grelhadas e mesa farta no Endres Restaurante">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content">
+            <span class="badge-red reveal">Churrasco &bull; Picadão &bull; Buffet Variado</span>
+            <h1 class="hero-title reveal">Sabor de Verdade,<br><span>Tem de Tudo</span> na Mesa.</h1>
+            <p class="hero-subtitle reveal">
+                No <strong>Endres Restaurante</strong> cada dia é uma festa de sabores: churrasco na brasa, picadões caprichados, buffet farto com pratos quentes, saladas frescas e sobremesas caseiras.
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#cardapio" class="btn btn-red btn-lg">
+                    <i data-lucide="utensils-crossed"></i> Ver Cardápio Completo
+                </a>
+                <a href="#reservas" class="btn btn-outline-light btn-lg">
+                    <i data-lucide="calendar-check"></i> Reservar ou Encomendar
+                </a>
+            </div>
+        </div>
+
+        <a href="#destaques" class="scroll-indicator" aria-label="Rolar para baixo">
+            <span>Explorar</span>
+            <i data-lucide="chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- DESTAQUES: TEM DE TUDO -->
+    <section id="destaques" class="section section-light">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag">Variedade &amp; Qualidade</span>
+                <h2 class="section-title">Aqui <span>Tem de Tudo</span> para o seu Apetite</h2>
+                <p class="section-desc">
+                    Seja para um almoço rápido e completo no buffet, reunir a galera em volta de um picadão ou saborear cortes na brasa, o Endres é o seu lugar.
+                </p>
+            </div>
+
+            <div class="highlights-grid">
+                <div class="highlight-card reveal">
+                    <div class="highlight-img">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=85" alt="Churrasco na brasa no Endres Restaurante">
+                        <span class="highlight-tag">Brasa Viva</span>
+                    </div>
+                    <div class="highlight-body">
+                        <h3>Churrasco na Brasa</h3>
+                        <p>Picanha, costela, alcatra, linguiça artesanal, frango e acompanhamentos na chapa com tempero no ponto certo.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card reveal">
+                    <div class="highlight-img">
+                        <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=85" alt="Picadão farto com carnes, petiscos e porções">
+                        <span class="highlight-tag">Para Reunir</span>
+                    </div>
+                    <div class="highlight-body">
+                        <h3>Picadão Caprichado</h3>
+                        <p>Tábua farta com tiras de carne, frango, calabresa, batata frita, mandioca, farofa, vinagrete e molhos da casa.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-card reveal">
+                    <div class="highlight-img">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=85" alt="Comidas de buffet variadas e pratos quentes">
+                        <span class="highlight-tag">Dia a Dia</span>
+                    </div>
+                    <div class="highlight-body">
+                        <h3>Comidas de Buffet</h3>
+                        <p>Buffet variado com pratos quentes caseiros, massas, feijão tropeiro, arroz soltinho, saladas frescas e sobremesas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO INTERATIVO -->
+    <section id="cardapio" class="section section-dark">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag">Cardápio da Casa</span>
+                <h2 class="section-title light">Escolha o seu <span>Pedido</span></h2>
+                <p class="section-desc light">
+                    Filtre por categoria e clique em qualquer item para ver detalhes completos e opções de preparo.
+                </p>
+            </div>
+
+            <div class="menu-filters reveal" role="tablist">
+                <button class="filter-btn active" data-filter="todos">Tudo no Menu</button>
+                <button class="filter-btn" data-filter="churrasco">Churrasco</button>
+                <button class="filter-btn" data-filter="picadao">Picadão &amp; Porções</button>
+                <button class="filter-btn" data-filter="buffet">Buffet &amp; Pratos</button>
+                <button class="filter-btn" data-filter="sobremesas">Sobremesas &amp; Bebidas</button>
+            </div>
+
+            <div id="menu-grid" class="menu-grid"></div>
+        </div>
+    </section>
+
+    <!-- GALERIA COMPLETA -->
+    <section id="galeria" class="section section-light">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag">Direto da Cozinha &amp; Brasa</span>
+                <h2 class="section-title">Galeria do <span>Endres</span></h2>
+                <p class="section-desc">
+                    Churrasco suculento, picadões fartos e pratos de buffet preparados todos os dias. Clique nas fotos para ampliar.
+                </p>
+            </div>
+
+            <div class="gallery-grid reveal">
+                <figure class="gallery-item item-large" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1000&q=85" alt="Corte nobre de churrasco fatiado">
+                    <figcaption>
+                        <span>Churrasco</span>
+                        <h4>Cortes Suculentos na Brasa</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="1">
+                    <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=800&q=85" alt="Picadão de carnes e petiscos na tábua">
+                    <figcaption>
+                        <span>Picadão</span>
+                        <h4>Picadão Completo da Casa</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="2">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=85" alt="Variedade de pratos e comidas de buffet">
+                    <figcaption>
+                        <span>Buffet Variado</span>
+                        <h4>Pratos Quentes &amp; Acompanhamentos</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="3">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=85" alt="Saladas frescas e opções leves do buffet">
+                    <figcaption>
+                        <span>Saladas &amp; Leves</span>
+                        <h4>Linha Fresca do Buffet</h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-index="4">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=85" alt="Sobremesas caseiras e doces do restaurante">
+                    <figcaption>
+                        <span>Sobremesas</span>
+                        <h4>Doces Caseiros para Fechar</h4>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESERVAS & ENCOMENDAS -->
+    <section id="reservas" class="section section-dark-alt">
+        <div class="container">
+            <div class="reservation-wrapper reveal">
+                <div class="reservation-info">
+                    <span class="section-tag">Atendimento Rápido</span>
+                    <h2 class="section-title light">Reserve Mesa ou <span>Encomende</span></h2>
+                    <p>
+                        Reserve sua mesa para o almoço, jantar ou confraternização, ou garanta seu <strong>Picadão</strong> e <strong>Buffet / Marmitex</strong> com antecedência.
+                    </p>
+
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <h5>Horário de Atendimento</h5>
+                                <p>Segunda a Sábado: 11h às 23h</p>
+                                <p>Domingos e Feriados: 11h às 16h30</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i data-lucide="flame"></i>
+                            <div>
+                                <h5>Picadões &amp; Grupos</h5>
+                                <p>Encomendas especiais para famílias, aniversários e empresas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-form-card">
+                    <form id="reservation-form" novalidate>
+                        <h3>Reserva / Encomenda</h3>
+
+                        <div class="form-group">
+                            <label for="res-name">Seu Nome *</label>
+                            <input type="text" id="res-name" placeholder="Ex: Rafael Endres" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-phone">Telefone / WhatsApp *</label>
+                                <input type="tel" id="res-phone" placeholder="(41) 99999-9999" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-type">Tipo de Solicitação *</label>
+                                <select id="res-type" required>
+                                    <option value="Reserva de Mesa" selected>Reserva de Mesa</option>
+                                    <option value="Encomenda de Picadão">Encomenda de Picadão</option>
+                                    <option value="Buffet / Marmitex">Buffet / Marmitex</option>
+                                    <option value="Evento / Confraternização">Evento / Confraternização</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-date">Data *</label>
+                                <input type="date" id="res-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-guests">Pessoas / Porções *</label>
+                                <select id="res-guests" required>
+                                    <option value="2">2 Pessoas / Média</option>
+                                    <option value="4" selected>4 Pessoas / Família</option>
+                                    <option value="6">6 Pessoas / Grande</option>
+                                    <option value="10+">10+ Pessoas / Grupo</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="res-notes">Observações (Churrasco, Picadão, Buffet...)</label>
+                            <input type="text" id="res-notes" placeholder="Ex: Picadão com extra de mandioca e refrigerante...">
+                        </div>
+
+                        <button type="submit" class="btn btn-red btn-full">
+                            Enviar Pedido / Reserva
+                        </button>
+                    </form>
+
+                    <div id="reservation-success" class="reservation-success hidden">
+                        <div class="success-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <h3>Solicitação Registada!</h3>
+                        <p id="success-details"></p>
+                        <div class="reservation-code">
+                            Código: <strong id="res-code">END-1024</strong>
+                        </div>
+                        <button id="new-reservation-btn" class="btn btn-outline-dark">Nova Solicitação</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & LOCALIZAÇÃO -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <svg class="logo-svg footer-logo" viewBox="0 0 280 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M52 46L140 24L228 46L140 72L52 46Z" fill="#E11D24"/>
+                        <path d="M90 66L194 26L200 32L96 72Z" fill="#FFFFFF"/>
+                        <path d="M188 66L86 24L81 30L182 72Z" fill="#FFFFFF"/>
+                        <path d="M84 23L92 26L89 31L82 28Z" fill="#FFFFFF"/>
+                        <path d="M79 26L87 29L84 34L77 31Z" fill="#FFFFFF"/>
+                        <ellipse cx="140" cy="24" rx="58" ry="13" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.5"/>
+                        <ellipse cx="140" cy="23" rx="34" ry="6" fill="#E5E5E5" stroke="#0A0A0A" stroke-width="1.5"/>
+                        <text x="140" y="96" text-anchor="middle" fill="#FFFFFF" font-family="'Alex Brush', 'Brush Script MT', cursive" font-size="44" letter-spacing="1">Endres</text>
+                        <text x="140" y="114" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11.5" letter-spacing="4.8">RESTAURANTE</text>
+                    </svg>
+                    <p>
+                        Churrasco, picadões completos, comidas de buffet variadas e hospitalidade de primeira no Endres Restaurante.
+                    </p>
+                    <div class="social-links">
+                        <a href="#contato" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#contato" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#reservas" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#destaques">Tem de Tudo</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#reservas">Reservas &amp; Encomendas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contato &amp; Endereço</h4>
+                    <ul class="contact-list">
+                        <li><i data-lucide="map-pin"></i> Rua Principal, 780 — Centro</li>
+                        <li><i data-lucide="phone"></i> (41) 3344-5566</li>
+                        <li><i data-lucide="smartphone"></i> (41) 99887-7665 (WhatsApp)</li>
+                        <li><i data-lucide="mail"></i> contato@endresrestaurante.com.br</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Endres Restaurante. Todos os direitos reservados.</p>
+                <p>Buffet &bull; Churrasco &bull; Picadão &bull; Encomendas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE DETALHES DO ITEM -->
+    <div id="dish-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close" aria-label="Fechar Modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX DA GALERIA -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Fechar Galeria">
+            <i data-lucide="x"></i>
+        </button>
+        <button id="lightbox-prev" class="lightbox-nav prev" aria-label="Anterior">
+            <i data-lucide="chevron-left"></i>
+        </button>
+        <div class="lightbox-stage">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+        <button id="lightbox-next" class="lightbox-nav next" aria-label="Próxima">
+            <i data-lucide="chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
